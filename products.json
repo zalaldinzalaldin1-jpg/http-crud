@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Smartfon Galaxy X10",
+    "description": "6.7 dyuymli OLED ekran, 128GB xotira, 5G qo‘llab-quvvatlashi bilan premium smartfon.",
+    "price": 899.99
+  },
+  {
+    "id": 2,
+    "name": "Noutbuk ProBook 15",
+    "description": "Intel i7 protsessor, 16GB RAM, 512GB SSD bilan yuqori unumli ish noutbuki.",
+    "price": 999
+  },
+  {
+    "id": 3,
+    "name": "Simli quloqchin SonicBass",
+    "description": "Yuqori sifatli ovoz va chuqur bass bilan qulay dizayndagi quloqchin.",
+    "price": 39.9
+  },
+  {
+    "id": 4,
+    "name": "Smart soat FitTime 3",
+    "description": "Yurak urish tezligi, uyquni kuzatish va bildirishnomalarni ko‘rsatish funksiyali smart soat.",
+    "price": 149.5
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth karnay BoomBox Mini",
+    "description": "Portativ, suvga chidamli va kuchli ovoz chiqaruvchi Bluetooth karnay.",
+    "price": 79.99
+  },
+  {
+    "id": 6,
+    "name": "Televizor UltraView 55\"",
+    "description": "55 dyuymli 4K UHD ekran, HDR qo‘llab-quvvatlashi bilan zamonaviy televizor.",
+    "price": 699
+  },
+  {
+    "id": 7,
+    "name": "Planshet TabLite 10",
+    "description": "10 dyuymli ekran, 64GB xotira va uzoq batareya umriga ega planshet.",
+    "price": 329
+  },
+  {
+    "id": 8,
+    "name": "Kamera PhotoMax Z5",
+    "description": "24MP kamera, 4K video yozish imkoniyati va Wi-Fi ulanishi bilan.",
+    "price": 549.99
+  },
+  {
+    "id": 9,
+    "name": "Mikroto‘lqinli pech HeatWave 800",
+    "description": "800Vt quvvatga ega, tez isitish va avtomatik tayyorlash rejimlari bilan.",
+    "price": 119.9
+  },
+  {
+    "id": 10,
+    "name": "Elektr choynak AquaHeat 1.7L",
+    "description": "Zanglamaydigan po‘latdan yasalgan, avtomatik o‘chish funksiyali choynak.",
+    "price": 34.5
+  }
+]
